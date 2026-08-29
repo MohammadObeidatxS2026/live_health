@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+health_monitor.db
+frontend/node_modules/
+frontend/dist/
+.env

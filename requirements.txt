@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psutil
+aiosqlite
+psycopg2-binary
+pytest
+httpx
